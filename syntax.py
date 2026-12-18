@@ -6,8 +6,8 @@ ollama run llama3.2:3b "Say hello in one sentence"
 
 sudo apt update
 sudo apt install -y python3-pip python3-venv
-mkdir jeeva
-cd jeeva
+mkdir newlin
+cd newlin
 python3 -m venv venv
 source venv/bin/activate
 
